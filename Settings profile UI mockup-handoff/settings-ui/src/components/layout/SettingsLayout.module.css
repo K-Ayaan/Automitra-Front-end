@@ -1,0 +1,9 @@
+.layout {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  background: var(--surface-page);
+}

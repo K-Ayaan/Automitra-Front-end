@@ -1,0 +1,17 @@
+.am-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+}
+
+.am-card--elevated {
+  box-shadow: var(--shadow-card);
+}
+
+.am-card__title {
+  font-size: 10.5px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--am-text-tertiary);
+}

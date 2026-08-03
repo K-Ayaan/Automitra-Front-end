@@ -1,0 +1,50 @@
+.topBar {
+  height: 64px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  background: var(--surface-card);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-page);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-pill);
+  padding: 9px 16px;
+  width: 360px;
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+  cursor: pointer;
+  text-align: left;
+  transition: background 150ms ease;
+}
+
+.search:hover {
+  background: var(--surface-active);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.iconAction {
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.iconAction:hover {
+  color: var(--text-primary);
+}

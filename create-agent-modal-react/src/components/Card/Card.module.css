@@ -1,0 +1,13 @@
+.card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  padding: 18px;
+}
+
+/* Hairline rule used to split a card's body from its footer stats. */
+.divider {
+  height: 1px;
+  background: var(--border-hairline);
+  margin: 14px 0 12px;
+}

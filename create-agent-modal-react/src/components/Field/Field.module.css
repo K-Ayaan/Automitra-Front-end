@@ -1,0 +1,147 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.label {
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
+  color: var(--text-primary);
+}
+
+/* Secondary label style used in the denser Call & inbound grid. */
+.labelMuted {
+  font-size: 12.5px;
+  font-weight: var(--weight-regular);
+  color: var(--text-secondary);
+}
+
+.help {
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+/* Shared control chrome: 38px bordered row. -------------------------------- */
+.control {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background: var(--surface-card);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.control::placeholder {
+  color: var(--text-secondary);
+}
+
+.control:hover:not(:disabled) {
+  border-color: var(--gray-400);
+}
+
+.control:focus-visible {
+  border-color: var(--gray-400);
+}
+
+/* Compact 34px variant (Call & inbound). */
+.controlSm {
+  height: 34px;
+  gap: 8px;
+}
+
+/* Read-only value row on a filled background ("Change in Voice tab →"). */
+.controlLocked {
+  border-color: transparent;
+  background: var(--surface-active);
+  gap: 10px;
+}
+
+.controlLocked:hover {
+  border-color: transparent;
+}
+
+.select {
+  cursor: pointer;
+  text-align: left;
+}
+
+.selectValue {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.adornment {
+  display: flex;
+  flex: none;
+  color: var(--text-secondary);
+}
+
+.suffix {
+  flex: none;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.linkOut {
+  margin-left: auto;
+  flex: none;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+/* Textarea ---------------------------------------------------------------- */
+.textareaWrap {
+  position: relative;
+}
+
+.textarea {
+  width: 100%;
+  resize: none;
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  padding: 12px 12px 28px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-hairline);
+  background: var(--surface-card);
+  color: var(--text-primary);
+  outline: none;
+}
+
+.textarea::placeholder {
+  color: var(--text-secondary);
+}
+
+.textarea:focus-visible {
+  border-color: var(--gray-400);
+}
+
+.counter {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  font-size: 11px;
+  color: var(--gray-400);
+  pointer-events: none;
+}

@@ -1,0 +1,76 @@
+/* Shared shell for the 40px form controls: SearchInput and Select. */
+.am-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 40px;
+  padding: 0 13px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background: var(--surface-card);
+}
+
+.am-field--grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.am-field:focus-within {
+  border-color: var(--gray-400);
+}
+
+.am-field__icon {
+  flex: none;
+  color: var(--text-secondary);
+}
+
+.am-field__input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 13.5px;
+  color: var(--text-primary);
+}
+
+.am-field__input::placeholder {
+  color: var(--am-text-tertiary);
+}
+
+/* Hide the WebKit clear affordance — it does not exist in the design. */
+.am-field__input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.am-field--select {
+  gap: 8px;
+  cursor: pointer;
+}
+
+.am-field--select:hover {
+  background: var(--am-surface-hover);
+}
+
+.am-field__select {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 13.5px;
+  color: var(--text-primary);
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.am-field__chevron {
+  flex: none;
+  pointer-events: none;
+  color: var(--text-secondary);
+}

@@ -1,0 +1,13 @@
+.track {
+  height: 4px;
+  border-radius: var(--radius-control);
+  background: var(--border-hairline);
+  overflow: hidden;
+}
+
+.fill {
+  height: 4px;
+  border-radius: var(--radius-control);
+  background: var(--fill-cta);
+  transition: width var(--duration-fast);
+}

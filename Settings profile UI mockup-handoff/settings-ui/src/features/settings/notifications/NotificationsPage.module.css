@@ -1,0 +1,38 @@
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  overflow-y: auto;
+  padding: var(--space-4) 28px;
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  margin-top: var(--space-3);
+}
+
+.smsField {
+  max-width: 320px;
+  height: 40px;
+}
+
+.timeRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.timeLabel {
+  font-size: 12.5px;
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+}
+
+.timeSelect {
+  width: 150px;
+}
+
+.timeSelectControl {
+  height: 38px;
+}

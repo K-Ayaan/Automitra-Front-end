@@ -1,0 +1,39 @@
+@import './tokens/colors.css';
+@import './tokens/fonts.css';
+@import './tokens/typography.css';
+@import './tokens/spacing.css';
+@import './tokens/shape.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--surface-page);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--text-primary);
+}
+
+a:hover {
+  color: var(--text-secondary);
+}
+
+/*
+ * Mucho Sans has no true tabular numerals; the prototype renders every figure
+ * (counts, phone numbers, emails, timestamps) in the system sans instead.
+ */
+.num {
+  font-family: var(--font-num);
+}
+
+button {
+  font-family: inherit;
+}

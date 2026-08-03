@@ -1,0 +1,26 @@
+.am-line-chart {
+  display: block;
+}
+
+.am-line-chart__grid line {
+  stroke: var(--border-hairline);
+  stroke-width: 1;
+}
+
+.am-line-chart__axis-label {
+  fill: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 10px;
+}
+
+.am-line-chart__series {
+  fill: none;
+  stroke: var(--chart-1);
+  stroke-width: 1.75;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.am-line-chart__marker {
+  fill: var(--chart-1);
+}

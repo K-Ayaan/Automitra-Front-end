@@ -1,0 +1,58 @@
+.am-status-dot {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font: var(--weight-regular) var(--text-meta) var(--font-sans);
+  color: var(--text-secondary);
+}
+
+.am-status-dot__mark {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: var(--radius-pill);
+}
+
+.am-status-dot__mark--success {
+  background: var(--status-success);
+}
+
+.am-status-dot__mark--warning {
+  background: var(--status-warning);
+}
+
+.am-status-dot__mark--error {
+  background: var(--status-error);
+}
+
+.am-status-dot__mark--neutral {
+  background: var(--gray-400);
+}
+
+.am-status-pill {
+  display: inline-flex;
+  padding: 3px 9px;
+  border-radius: var(--radius-control);
+  font: var(--weight-semibold) 11.5px var(--font-sans);
+  white-space: nowrap;
+}
+
+.am-status-pill--success {
+  background: var(--status-success-bg);
+  color: var(--status-success);
+}
+
+.am-status-pill--warning {
+  background: var(--status-warning-bg);
+  color: var(--status-warning);
+}
+
+.am-status-pill--error {
+  background: var(--status-error-bg);
+  color: var(--status-error);
+}
+
+.am-status-pill--neutral {
+  background: var(--surface-active);
+  color: var(--text-secondary);
+}

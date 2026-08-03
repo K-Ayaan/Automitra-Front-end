@@ -1,0 +1,96 @@
+.setting {
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--text-small);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.description {
+  margin-top: 3px;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 11px;
+}
+
+.track {
+  position: relative;
+  flex: 1;
+  height: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.rail {
+  width: 100%;
+  height: 4px;
+  border-radius: var(--radius-control);
+  background: #eaeae8;
+}
+
+.fill {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  height: 4px;
+  border-radius: var(--radius-control);
+  background: var(--fill-cta);
+}
+
+/* Center notch on bipolar scales (presence / frequency penalty). */
+.notch {
+  position: absolute;
+  left: 50%;
+  top: 2px;
+  width: 1px;
+  height: 12px;
+  background: #dcdcd9;
+}
+
+.thumb {
+  position: absolute;
+  top: 1px;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  border-radius: 50%;
+  background: var(--surface-card);
+  border: 1.5px solid var(--fill-cta);
+  box-shadow: 0 1px 2px rgba(23, 23, 23, 0.12);
+  pointer-events: none;
+}
+
+/* The real <input type=range> sits invisibly on top so the control is
+   keyboard- and pointer-operable while the painted parts above provide the
+   design's exact look. */
+.input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.input:focus-visible + .thumb {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
+.value {
+  flex: none;
+  text-align: right;
+  font-size: var(--text-small);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}

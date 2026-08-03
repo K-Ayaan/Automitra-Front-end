@@ -1,0 +1,40 @@
+.am-modal__scrim {
+  position: fixed;
+  inset: 0;
+  background: var(--scrim);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: var(--space-10) 0;
+  z-index: 100;
+  animation: am-modal-fade 150ms var(--ease-standard);
+}
+
+.am-modal__panel {
+  width: var(--am-modal-width, 900px);
+  max-width: calc(100vw - var(--space-8));
+  max-height: 100%;
+  overflow: auto;
+  background: var(--surface-card);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-dialog);
+  padding: 26px 28px 28px;
+  animation: am-modal-rise 150ms var(--ease-standard);
+}
+
+.am-modal__panel:focus {
+  outline: none;
+}
+
+@keyframes am-modal-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes am-modal-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}

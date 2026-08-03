@@ -1,0 +1,28 @@
+.link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-primary);
+  font-size: 12.5px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.link:hover {
+  color: var(--text-secondary);
+}
+
+/** Secondary affordance sitting next to a stronger control, e.g. "Replace". */
+.muted {
+  color: var(--text-secondary);
+}
+
+.muted:hover {
+  color: var(--text-primary);
+}
+
+.strong {
+  font-weight: var(--weight-semibold);
+}

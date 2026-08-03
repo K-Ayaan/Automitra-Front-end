@@ -1,0 +1,74 @@
+.option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 16px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-option);
+  background: var(--surface-card);
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--duration-fast), border-color var(--duration-fast),
+    box-shadow var(--duration-fast);
+}
+
+.option:hover:not(:disabled) {
+  background: var(--surface-hover);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-hover);
+}
+
+.option:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 40px light-gray disc holding an 18px near-black line icon. */
+.media {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--surface-active);
+  color: var(--text-primary);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  display: block;
+  font-size: 14.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.description {
+  display: block;
+  margin-top: 3px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.badge {
+  margin-top: 8px;
+}
+
+.chevron {
+  flex: none;
+  color: var(--text-secondary);
+}
+
+/* List wrapper — 10px gutters between options. */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

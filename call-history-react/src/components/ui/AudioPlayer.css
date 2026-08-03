@@ -1,0 +1,112 @@
+.am-audio {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--border-hairline);
+  border-radius: 12px;
+}
+
+.am-audio__play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--fill-cta);
+  color: var(--fill-cta-text);
+  cursor: pointer;
+}
+
+.am-audio__play:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.am-audio__time {
+  flex: none;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.am-audio__track {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--border-hairline);
+}
+
+.am-audio__fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: var(--radius-pill);
+  background: var(--fill-cta);
+  pointer-events: none;
+}
+
+/*
+ * The range input is the real control but is visually transparent: the design shows
+ * a plain 4px bar with no thumb, so the fill above does the drawing.
+ */
+.am-audio__range {
+  position: absolute;
+  inset: -8px 0;
+  width: 100%;
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.am-audio__range:disabled {
+  cursor: default;
+}
+
+.am-audio__range::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.am-audio__range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.am-audio__range:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+  border-radius: var(--radius-pill);
+}
+
+.am-audio__control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.am-audio__control:hover {
+  color: var(--text-primary);
+}

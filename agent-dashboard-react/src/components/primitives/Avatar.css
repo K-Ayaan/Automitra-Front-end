@@ -1,0 +1,31 @@
+.am-avatar {
+  width: var(--am-avatar-size, 28px);
+  height: var(--am-avatar-size, 28px);
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-size: var(--am-avatar-font-size, 11px);
+  font-weight: var(--am-avatar-font-weight, 700);
+  line-height: 1;
+  user-select: none;
+}
+
+.am-avatar--rounded {
+  border-radius: var(--radius-control);
+}
+
+.am-avatar--circle {
+  border-radius: var(--radius-pill);
+}
+
+.am-avatar--muted {
+  background: var(--surface-active);
+  color: var(--text-primary);
+}
+
+.am-avatar--inverse {
+  background: var(--fill-cta);
+  color: var(--text-on-fill);
+}

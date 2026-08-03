@@ -1,0 +1,67 @@
+.upload {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: none;
+  padding: 7px 14px;
+  border: 1px dashed var(--border-dashed);
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 12.5px;
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+  transition:
+    background 120ms ease,
+    border-color 120ms ease;
+}
+
+.upload:hover {
+  background: var(--surface-sunken);
+  border-color: var(--gray-450);
+}
+
+/** Used when the document is the one blocking the submission. */
+.strong {
+  border-color: var(--border-strong);
+}
+
+.strong:hover {
+  background: var(--surface-sunken);
+  border-color: var(--border-strong);
+}
+
+/**
+ * Reads as a secondary button rather than a drop target: the Profile photo and
+ * logo pickers replace an existing asset, so nothing is missing to dash around.
+ */
+.plain {
+  padding: 6px 12px;
+  border: 1px solid var(--border-hairline);
+  border-style: solid;
+  background: var(--surface-card);
+  font-size: var(--text-small);
+}
+
+.plain:hover {
+  background: var(--surface-active);
+  border-color: var(--border-hairline);
+}
+
+.input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.upload:focus-within {
+  outline: 2px solid var(--gray-900);
+  outline-offset: 2px;
+}

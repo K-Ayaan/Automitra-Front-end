@@ -1,0 +1,48 @@
+.am-config-panel {
+  margin-top: var(--space-5);
+  background: var(--surface-page);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  padding: var(--space-4) 18px;
+}
+
+.am-config-panel__row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.am-config-panel__prompt {
+  margin-top: 14px;
+  max-width: 660px;
+  font: var(--weight-regular) var(--text-meta) / var(--leading-relaxed) var(--font-sans);
+  color: var(--text-secondary);
+  text-wrap: pretty;
+}
+
+.am-definition-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.am-definition-list__item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.am-definition-list__label {
+  font: var(--weight-regular) 11px var(--font-sans);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.am-definition-list__value {
+  margin: 0;
+  font: var(--weight-semibold) var(--text-small) var(--font-sans);
+  color: var(--text-primary);
+}

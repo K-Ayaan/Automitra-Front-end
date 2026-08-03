@@ -1,0 +1,30 @@
+.group {
+  display: flex;
+  gap: 8px;
+}
+
+.segment {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 16px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background var(--duration-fast);
+}
+
+.segment:hover:not(.active) {
+  background: var(--surface-active);
+}
+
+/* Selected reads as a heavier near-black outline — no fill, no accent color. */
+.active {
+  border: 1.5px solid var(--text-primary);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}

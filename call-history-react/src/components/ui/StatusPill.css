@@ -1,0 +1,40 @@
+.am-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: var(--weight-semibold);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.am-status-pill--solid {
+  background: var(--fill-cta);
+  color: var(--fill-cta-text);
+}
+
+.am-status-pill--muted {
+  gap: 7px;
+  background: var(--surface-active);
+  color: var(--text-primary);
+}
+
+.am-status-pill--outline {
+  border-color: var(--border-hairline);
+  color: var(--text-secondary);
+}
+
+.am-status-pill__dot {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.am-status-pill__dot--pulse {
+  animation: am-pulse 1.4s ease-in-out infinite;
+}

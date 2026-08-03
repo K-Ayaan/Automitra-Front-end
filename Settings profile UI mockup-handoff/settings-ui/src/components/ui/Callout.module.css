@@ -1,0 +1,42 @@
+.callout {
+  display: flex;
+  gap: 14px;
+  padding: 18px 20px;
+  border-radius: var(--radius-control);
+  background: var(--surface-subtle);
+  border: 1.5px solid var(--border-strong);
+}
+
+.icon {
+  flex: none;
+  margin-top: 1px;
+  color: var(--text-primary);
+  line-height: 0;
+}
+
+.body {
+  min-width: 0;
+}
+
+.message {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--text-primary);
+  text-wrap: pretty;
+}
+
+.title {
+  font-weight: var(--weight-bold);
+}
+
+.meta {
+  margin-top: var(--space-2);
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+/** Quiet variant — hairline border, no emphasis. */
+.subtle {
+  border: 1px solid var(--border-hairline);
+  background: var(--surface-card);
+}

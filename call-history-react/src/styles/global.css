@@ -1,0 +1,125 @@
+@import './tokens.css';
+
+/*
+ * Mucho Sans (brand font, self-hosted from /public/fonts).
+ *
+ * The unicode-range split is deliberate and matches the mockup: Mucho Sans covers
+ * latin letters only, so digits and punctuation fall through to the system grotesk.
+ * Call History is dense with numbers — dropping this rule visibly changes the table.
+ */
+@font-face {
+  font-family: 'Mucho Sans';
+  src: url('/fonts/mucho-sans-light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A, U+00C0-024F;
+}
+@font-face {
+  font-family: 'Mucho Sans';
+  src: url('/fonts/mucho-sans-regular.otf') format('opentype');
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A, U+00C0-024F;
+}
+@font-face {
+  font-family: 'Mucho Sans';
+  src: url('/fonts/mucho-sans-italic.otf') format('opentype');
+  font-weight: 400 500;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A, U+00C0-024F;
+}
+@font-face {
+  font-family: 'Mucho Sans';
+  src: url('/fonts/mucho-sans-bold.otf') format('opentype');
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A, U+00C0-024F;
+}
+@font-face {
+  font-family: 'Mucho Sans';
+  src: url('/fonts/mucho-sans-heavy.otf') format('opentype');
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A, U+00C0-024F;
+}
+/* Digits, punctuation and everything outside the ranges above. */
+@font-face {
+  font-family: 'Mucho Sans';
+  src: local('Arial'), local('Helvetica'), local('Liberation Sans');
+  font-weight: 100 900;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--surface-page);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* Live-call status dot. Kept global so any surface can use `am-pulse`. */
+@keyframes am-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.72);
+  }
+}
+
+/* Visible only to screen readers. */
+.am-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+:where(button, [role='button'], [tabindex]):focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,33 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-pill);
+  background: var(--surface-active);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+  transition:
+    background 120ms ease,
+    border-color 120ms ease,
+    color 120ms ease;
+}
+
+.chip:hover {
+  color: var(--text-primary);
+}
+
+.selected {
+  border-color: var(--fill-cta);
+  background: var(--fill-cta);
+  color: var(--fill-cta-text);
+}
+
+.selected:hover {
+  color: var(--fill-cta-text);
+  filter: brightness(1.15);
+}

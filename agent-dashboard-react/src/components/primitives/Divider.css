@@ -1,0 +1,14 @@
+.am-divider {
+  flex: none;
+  background: var(--border-hairline);
+}
+
+.am-divider--horizontal {
+  height: 1px;
+  width: 100%;
+}
+
+.am-divider--vertical {
+  width: 1px;
+  height: 20px;
+}

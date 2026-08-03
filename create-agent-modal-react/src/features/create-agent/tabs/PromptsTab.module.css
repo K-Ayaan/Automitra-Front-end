@@ -1,0 +1,163 @@
+.editor {
+  margin-top: 13px;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 13px;
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.9;
+  color: var(--text-primary);
+  resize: vertical;
+  outline: none;
+}
+
+.editor:focus-visible {
+  border-color: var(--gray-400);
+}
+
+/* Rendered (non-editing) view where {{vars}} become chips. */
+.rendered {
+  margin-top: 13px;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  font-size: 13.5px;
+  line-height: 1.9;
+  color: var(--text-primary);
+  cursor: text;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: var(--radius-control);
+  background: var(--surface-active);
+  font-size: var(--text-caption);
+  vertical-align: baseline;
+}
+
+.chipBrace {
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+}
+
+.chipName {
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+}
+
+.hint {
+  margin-top: 9px;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+.count {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 9px;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+/* Custom variables card --------------------------------------------------- */
+.varsHeader {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.brace {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+}
+
+.varsTitle {
+  flex: 1;
+  font-size: var(--text-body);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.addRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.addInput {
+  flex: 1;
+  min-width: 0;
+  height: 36px;
+  padding: 0 11px;
+  box-sizing: border-box;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.addInput::placeholder {
+  color: var(--text-secondary);
+}
+
+.varList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.var {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 11px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--surface-active);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.varName {
+  flex: 1;
+  min-width: 0;
+}
+
+.iconButton {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.iconButton:hover {
+  color: var(--text-primary);
+}
+
+.footnote {
+  margin-top: 14px;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  text-wrap: pretty;
+}

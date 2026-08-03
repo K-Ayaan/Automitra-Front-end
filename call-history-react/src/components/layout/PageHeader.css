@@ -1,0 +1,21 @@
+.am-page-header {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.am-page-header__title {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text-primary);
+}
+
+.am-page-header__actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

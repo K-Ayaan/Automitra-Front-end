@@ -1,0 +1,116 @@
+.title {
+  font-size: 19px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.description {
+  margin-top: 4px;
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+  line-height: 1.5;
+  max-width: 620px;
+  text-wrap: pretty;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 22px;
+}
+
+/* Vertical rhythm between sections inside a panel. */
+.sections > * + * {
+  margin-top: 16px;
+}
+
+.sectionsTight > * + * {
+  margin-top: 10px;
+}
+
+.sectionsFirst {
+  margin-top: 20px;
+}
+
+/* Bordered box with no header — used where a section has no title. */
+.box {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  padding: 18px;
+}
+
+.twoUp {
+  display: flex;
+  gap: 14px;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 28px;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px 14px;
+}
+
+.note {
+  margin-top: 10px;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.help {
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+/* Dashed attach target (knowledge base). */
+.dropZone {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1.5px dashed var(--gray-400);
+  border-radius: var(--radius-control);
+  transition: background var(--duration-fast);
+}
+
+.dropZone:hover {
+  background: #fbfbfa;
+}
+
+.dropZoneLabel {
+  flex: 1;
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+}
+
+.inlineLink {
+  font-size: 11.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  text-decoration: none;
+  border-bottom: 1px solid var(--gray-400);
+}
+
+.inlineHelpRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+.icon {
+  display: flex;
+  flex: none;
+  color: var(--text-secondary);
+}

@@ -1,0 +1,48 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.summary {
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+}
+
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.page {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: var(--radius-control);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-num);
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 150ms ease, color 150ms ease;
+}
+
+.page:hover:not(.current):not(:disabled) {
+  background: var(--surface-active);
+  color: var(--text-primary);
+}
+
+.current {
+  background: var(--fill-cta);
+  color: var(--fill-cta-text);
+}
+
+/* No dimming at the ends of the range — the design keeps the arrows uniform. */
+.page:disabled {
+  cursor: default;
+}

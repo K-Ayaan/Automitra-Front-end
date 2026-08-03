@@ -1,0 +1,176 @@
+/* Bordered subsection inside a Card. ------------------------------------- */
+.section {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  padding: 18px;
+}
+
+.compact {
+  padding: 14px 16px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Title and description on one baseline (Call & inbound). */
+.headerInline {
+  align-items: baseline;
+}
+
+.headerInline .heading {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.heading {
+  min-width: 0;
+}
+
+.title {
+  font-size: 14.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.description {
+  margin-top: 5px;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+  line-height: 1.5;
+  max-width: 520px;
+  text-wrap: pretty;
+}
+
+.headerInline .description {
+  margin-top: 0;
+  white-space: nowrap;
+}
+
+.toggleButton {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.body {
+  margin-top: 18px;
+}
+
+/* Collapsed teaser row ("Buffering · 1 setting"). ------------------------- */
+.teaser {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 16px 18px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  background: #fbfbfa;
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--duration-fast);
+}
+
+.teaser:hover {
+  background: #f7f7f6;
+}
+
+/* Single-line variant used on Call & inbound. */
+.teaserInline {
+  gap: 12px;
+  padding: 11px 16px;
+}
+
+.teaserIcon {
+  display: flex;
+  flex: none;
+  color: var(--text-primary);
+}
+
+.teaserMain {
+  flex: 1;
+  min-width: 0;
+}
+
+.teaserTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.teaserTitle {
+  font-size: 14.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.teaserInline .teaserTitle {
+  font-size: var(--text-body);
+  white-space: nowrap;
+}
+
+.teaserDescription {
+  margin-top: 4px;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.teaserInline .teaserDescription {
+  margin-top: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* "3 SETTINGS" count chip. */
+.count {
+  flex: none;
+  padding: 2px 7px;
+  border-radius: var(--radius-control);
+  background: var(--surface-active);
+  font-size: 10.5px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.teaserChevron {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background: var(--surface-card);
+  color: var(--text-primary);
+}
+
+/* Shared bits ------------------------------------------------------------ */
+.eyebrow {
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.rule {
+  height: 1px;
+  background: var(--border-hairline);
+}

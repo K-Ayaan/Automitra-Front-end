@@ -1,0 +1,153 @@
+.eyebrow {
+  font-size: 10.5px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.card {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  padding: 16px;
+  margin-top: 14px;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--surface-active);
+  color: var(--text-primary);
+}
+
+.name {
+  margin-top: 13px;
+  font-size: 14.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+/* Placeholder name reads as italic muted text until one is entered. */
+.namePlaceholder {
+  font-weight: var(--weight-regular);
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 7px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gray-400);
+}
+
+.statusText {
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.rule {
+  height: 1px;
+  background: var(--border-hairline);
+  margin: 14px 0;
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.rowLabel {
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.rowValue {
+  font-size: 12.5px;
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+}
+
+.rowValueEmpty {
+  font-weight: var(--weight-regular);
+  color: var(--text-secondary);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* Progress block ---------------------------------------------------------- */
+.progress {
+  margin-top: 18px;
+}
+
+.progressLabel {
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+.progressBar {
+  margin-top: 8px;
+}
+
+.progressHint {
+  margin-top: 8px;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+/* Reassurance line used where there is no progress bar. */
+.standaloneHint {
+  margin-top: 16px;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 40px;
+  margin-top: 16px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--fill-cta);
+  color: var(--fill-cta-text);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+  transition: filter var(--duration-fast);
+}
+
+.cta:hover {
+  filter: brightness(1.15);
+}

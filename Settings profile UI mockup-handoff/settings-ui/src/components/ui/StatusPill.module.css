@@ -1,0 +1,36 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: none;
+  padding: 6px 12px;
+  border-radius: var(--radius-control);
+  font-size: 12.5px;
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+}
+
+/**
+ * Default. The brief keeps chrome monochrome: a selected/att state is a light
+ * grey pill, never a coloured fill.
+ */
+.neutral {
+  background: var(--surface-active);
+  color: var(--text-primary);
+}
+
+/* Functional tones — call outcomes and sync states only, never decoration. */
+.success {
+  background: var(--status-success-bg);
+  color: var(--status-success);
+}
+
+.error {
+  background: var(--status-error-bg);
+  color: var(--status-error);
+}
+
+.warning {
+  background: var(--status-warning-bg);
+  color: var(--status-warning);
+}

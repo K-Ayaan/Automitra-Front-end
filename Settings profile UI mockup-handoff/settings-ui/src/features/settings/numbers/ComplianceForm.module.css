@@ -1,0 +1,30 @@
+.fields {
+  margin-top: 26px;
+}
+
+.signatoryFields,
+.documents {
+  margin-top: 18px;
+}
+
+.templateNote {
+  margin: 12px 0 0;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.useCase {
+  max-width: 50%;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 26px;
+}
+
+@media (max-width: 900px) {
+  .useCase {
+    max-width: none;
+  }
+}

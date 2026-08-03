@@ -1,0 +1,7 @@
+/* Absorbs the leftover height of the content canvas so the table scrolls, not the page. */
+.am-call-history__table {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}

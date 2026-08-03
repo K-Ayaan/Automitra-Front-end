@@ -1,0 +1,25 @@
+.am-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-5);
+  margin-bottom: 26px;
+}
+
+.am-page-header__text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.am-page-header__title {
+  font: var(--weight-heavy) var(--text-page-title) / 1.15 var(--font-sans);
+  letter-spacing: -0.015em;
+  color: var(--text-primary);
+}
+
+.am-page-header__description {
+  font: var(--weight-regular) var(--text-body) var(--font-sans);
+  color: var(--text-secondary);
+}

@@ -1,0 +1,213 @@
+.body {
+  overflow-y: auto;
+  padding: var(--space-8) 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 120px);
+  gap: var(--space-8) 28px;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  height: 120px;
+  padding: 0;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  background: var(--surface-card);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition:
+    border-color 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.button:hover {
+  border-color: var(--gray-450);
+}
+
+/* A connected tile lifts off the page instead of sitting in an outline. */
+.buttonConnected {
+  border-color: transparent;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.05),
+    0 10px 26px rgba(0, 0, 0, 0.09);
+}
+
+.buttonConnected:hover {
+  border-color: transparent;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--surface-active);
+  color: var(--text-placeholder);
+  font-weight: var(--weight-heavy);
+  letter-spacing: -0.03em;
+}
+
+.connectedMark {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--surface-card);
+  border-radius: 50%;
+  background: var(--fill-cta);
+  color: var(--fill-cta-text);
+}
+
+.tileName {
+  font-size: var(--text-caption);
+  line-height: 1.35;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: 36px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+/* --------------------------------------------------------- connect dialog */
+
+.dialogLogo {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.dialogCopy {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  text-wrap: pretty;
+}
+
+/* ---------------------------------------------------------- manage drawer */
+
+.drawerHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.drawerLogo {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  font-size: 19px;
+}
+
+.drawerTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.drawerTitle {
+  font-size: 15px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.drawerDisconnect {
+  display: inline-block;
+  margin-top: 5px;
+  font-size: var(--text-caption);
+}
+
+.drawerSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* --------------------------------------------------------- sync timeline */
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  padding-left: 4px;
+}
+
+.event {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.eventRail {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+}
+
+.eventDot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: var(--border-hairline);
+}
+
+.eventDotLatest {
+  background: var(--fill-cta);
+}
+
+.eventDotRecent {
+  background: var(--text-secondary);
+}
+
+.eventLine {
+  flex: 1;
+  width: 1px;
+  background: var(--border-hairline);
+}
+
+.eventBody {
+  padding-bottom: var(--space-4);
+}
+
+.eventBodyLast {
+  padding-bottom: 0;
+}
+
+.eventText {
+  font-size: var(--text-small);
+  color: var(--text-primary);
+}
+
+.eventTime {
+  margin-top: 2px;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}

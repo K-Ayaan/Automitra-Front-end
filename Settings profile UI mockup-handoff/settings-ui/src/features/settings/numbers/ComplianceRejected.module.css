@@ -1,0 +1,13 @@
+.callout {
+  margin-top: 22px;
+}
+
+.documents {
+  margin-top: 18px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 26px;
+}

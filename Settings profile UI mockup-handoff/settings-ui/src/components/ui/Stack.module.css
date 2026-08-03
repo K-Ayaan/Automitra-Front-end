@@ -1,0 +1,10 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.row {
+  flex-direction: row;
+  align-items: center;
+}

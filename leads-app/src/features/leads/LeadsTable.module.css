@@ -1,0 +1,56 @@
+.name {
+  font-size: var(--text-body);
+  font-weight: var(--weight-semibold);
+}
+
+.company {
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.contactLine {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+  min-width: 0;
+}
+
+.sourceCell {
+  gap: 7px;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.assignedCell {
+  gap: 8px;
+}
+
+.assignedName {
+  font-size: var(--text-small);
+  flex: 1;
+  min-width: 0;
+}
+
+.unassigned {
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+  flex: 1;
+  min-width: 0;
+}
+
+.activityCell {
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.actionsCell {
+  gap: 6px;
+}
+
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

@@ -1,0 +1,12 @@
+.am-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  border-radius: 50%;
+  background: var(--surface-active);
+  color: var(--text-primary);
+  font-weight: var(--weight-bold);
+  letter-spacing: 0;
+  user-select: none;
+}

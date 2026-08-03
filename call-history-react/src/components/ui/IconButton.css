@@ -1,0 +1,54 @@
+.am-icon-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.am-icon-button--sm {
+  width: 30px;
+  height: 30px;
+}
+
+.am-icon-button--md {
+  width: 34px;
+  height: 34px;
+  color: var(--am-text-muted);
+}
+
+.am-icon-button--lg {
+  width: 38px;
+  height: 38px;
+}
+
+.am-icon-button--bordered {
+  border-color: var(--border-hairline);
+  background: var(--surface-card);
+}
+
+.am-icon-button--sm:hover,
+.am-icon-button--md:hover {
+  background: var(--am-surface-hover);
+}
+
+.am-icon-button--lg:hover {
+  background: var(--surface-active);
+}
+
+.am-icon-button__indicator {
+  position: absolute;
+  top: 6px;
+  right: 7px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--text-primary);
+}

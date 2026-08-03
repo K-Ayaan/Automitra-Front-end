@@ -1,0 +1,150 @@
+/**
+ * The inner Phone Numbers card scrolls, so the panel body itself does not.
+ * The prototype crops the compliance strip with a negative margin to fit its
+ * fixed canvas; drawn at full height it takes the normal 24px top padding.
+ */
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  overflow: hidden;
+  padding: var(--space-6) 28px;
+}
+
+/* Approved-compliance strip: one line of provenance and a way back to it. */
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.summaryText {
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+.list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  margin-top: 22px;
+}
+
+/* --------------------------------------------------------------- number cell */
+
+.number {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.numberValue {
+  font-size: 13.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.unassigned {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-placeholder);
+}
+
+/* ------------------------------------------------------------ buy dialog */
+
+.availableGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background: var(--surface-card);
+}
+
+.searchIcon {
+  flex: none;
+  color: var(--text-secondary);
+}
+
+.searchInput {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: none;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+}
+
+.searchInput::placeholder {
+  color: var(--text-placeholder);
+}
+
+.searchInput:focus {
+  outline: none;
+}
+
+.availableList {
+  margin-top: -12px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  overflow: hidden;
+}
+
+.availableRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-bottom: 1px solid var(--border-hairline);
+  background: transparent;
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition: background 120ms ease;
+}
+
+.availableRow:hover {
+  background: var(--surface-page);
+}
+
+.availableRowSelected,
+.availableRowSelected:hover {
+  background: var(--surface-active);
+}
+
+.availableRowLast {
+  border-bottom: 0;
+}
+
+.availableNumber {
+  font-size: 13.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.availablePrice {
+  margin-left: auto;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.availableEmpty {
+  padding: 16px 14px;
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+}

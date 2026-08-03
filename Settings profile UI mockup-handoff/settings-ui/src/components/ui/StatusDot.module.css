@@ -1,0 +1,39 @@
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.on {
+  color: var(--text-primary);
+}
+
+.pending {
+  color: var(--text-secondary);
+}
+
+.off .dot {
+  background: var(--border-hairline);
+}
+
+/* Hollow ring: an alarm that keeps the palette monochrome. */
+.failed {
+  color: var(--text-primary);
+}
+
+.failed .dot {
+  background: transparent;
+  border: 1.5px solid currentColor;
+  box-sizing: border-box;
+}

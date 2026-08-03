@@ -1,0 +1,46 @@
+.am-table {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-menu);
+  overflow: hidden;
+}
+
+.am-table__head,
+.am-table__row {
+  display: grid;
+  grid-template-columns: var(--am-table-columns);
+  gap: var(--space-4);
+}
+
+.am-table__head {
+  padding: 10px var(--space-4);
+  background: var(--surface-page);
+  border-bottom: 1px solid var(--border-hairline);
+  font: var(--weight-semibold) 11px var(--font-sans);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.am-table__row {
+  align-items: center;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-hairline);
+  font: var(--weight-regular) var(--text-meta) var(--font-sans);
+}
+
+.am-table__row:last-child {
+  border-bottom: none;
+}
+
+.am-table__row.is-interactive {
+  cursor: pointer;
+  transition: background var(--motion-fast) var(--ease-standard);
+}
+
+.am-table__row.is-interactive:hover {
+  background: var(--surface-page);
+}
+
+.am-table__cell--muted {
+  color: var(--text-secondary);
+}

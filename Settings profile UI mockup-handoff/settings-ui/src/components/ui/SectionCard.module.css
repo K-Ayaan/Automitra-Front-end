@@ -1,0 +1,57 @@
+.card {
+  flex: none;
+  min-width: 0;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-panel);
+  background: var(--surface-card);
+}
+
+.default {
+  padding: 28px;
+}
+
+.roomy {
+  padding: 34px;
+}
+
+.compact {
+  padding: 15px 22px;
+}
+
+/* Trailing rows carry their own bottom padding, so the card gives back 4px. */
+.list {
+  padding: 16px 22px 4px;
+}
+
+.fill {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.title {
+  font-size: 15px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.description {
+  margin-top: 3px;
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex: none;
+}

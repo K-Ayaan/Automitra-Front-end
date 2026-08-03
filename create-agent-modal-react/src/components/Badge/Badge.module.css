@@ -1,0 +1,28 @@
+.base {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  font-size: 10.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+/* Agent-card status chip: hairline outline, 22px tall, wide tracking. */
+.outline {
+  height: 22px;
+  padding: 0 9px;
+  border-color: var(--border-hairline);
+  letter-spacing: 0.06em;
+}
+
+/* In-card marker chip ("FASTEST WAY TO LAUNCH"): filled light-gray, 20px tall. */
+.soft {
+  height: 20px;
+  padding: 0 8px;
+  background: var(--surface-active);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}

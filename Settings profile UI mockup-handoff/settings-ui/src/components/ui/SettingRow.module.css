@@ -1,0 +1,70 @@
+.wrapper {
+  min-width: 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+.comfortable {
+  gap: var(--space-6);
+  padding: 22px 0;
+}
+
+.default {
+  padding: 10px 0;
+}
+
+.compact {
+  gap: 14px;
+  padding: 12px 0;
+}
+
+.tight {
+  gap: var(--space-4);
+  padding: 6px 0;
+}
+
+.dividerTop {
+  border-top: 1px solid var(--border-hairline);
+}
+
+.dividerBottom {
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.body {
+  min-width: 0;
+}
+
+.title {
+  font-size: 13.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.compact .title {
+  font-size: var(--text-small);
+}
+
+.description {
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.compact .description {
+  font-size: 11.5px;
+}
+
+.control {
+  flex: none;
+}
+
+/* Indented follow-up field, shown only while the row's switch is on. */
+.detail {
+  padding: 0 0 12px 24px;
+}

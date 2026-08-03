@@ -1,0 +1,61 @@
+.group {
+  display: flex;
+}
+
+.option {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+  border: 1px solid transparent;
+  background: transparent;
+  transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+/* pill: a segmented track that floats on the page canvas */
+.pill {
+  gap: 4px;
+  background: var(--surface-page);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-pill);
+  padding: 3px;
+}
+
+.pill .option {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  color: var(--text-secondary);
+}
+
+.pill .option:hover:not(.selected) {
+  color: var(--text-primary);
+}
+
+.pill .selected {
+  background: var(--fill-cta);
+  color: var(--fill-cta-text);
+}
+
+/* block: equal-width control buttons, used inside panels */
+.block {
+  gap: 6px;
+}
+
+.block .option {
+  flex: 1;
+  text-align: center;
+  padding: 7px 0;
+  border-radius: var(--radius-control);
+  border-color: var(--border-hairline);
+  color: var(--text-primary);
+}
+
+.block .option:hover:not(.selected) {
+  background: var(--surface-active);
+}
+
+.block .selected {
+  background: var(--fill-cta);
+  border-color: var(--fill-cta);
+  color: var(--fill-cta-text);
+}

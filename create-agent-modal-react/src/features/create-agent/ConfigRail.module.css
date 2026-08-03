@@ -1,0 +1,128 @@
+.rail {
+  width: 220px;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 14px;
+  background: var(--surface-card);
+  border-right: 1px solid var(--border-hairline);
+  box-shadow: 1px 0 2px rgba(23, 23, 23, 0.03);
+  overflow-y: auto;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--duration-fast);
+}
+
+.item:hover:not(.itemActive) {
+  background: #f7f7f6;
+}
+
+.itemActive {
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  background: var(--surface-active);
+}
+
+.itemIcon {
+  display: flex;
+  flex: none;
+}
+
+.itemLabel {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Completed check on visited steps. */
+.check {
+  display: flex;
+  flex: none;
+  color: var(--text-secondary);
+}
+
+.divider {
+  height: 1px;
+  background: var(--border-hairline);
+  margin: 12px 0;
+}
+
+/* Developer settings group header --------------------------------------- */
+.groupHeader {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.groupHeaderCollapsed {
+  padding: 12px 12px 6px;
+}
+
+.groupHint {
+  padding: 0 12px 0 40px;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.subList {
+  margin: 2px 0 0 16px;
+  padding-left: 14px;
+  border-left: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.subItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 11px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--duration-fast);
+}
+
+.subItem:hover:not(.subItemActive) {
+  background: #f7f7f6;
+}
+
+.subItemActive {
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  background: var(--surface-active);
+}

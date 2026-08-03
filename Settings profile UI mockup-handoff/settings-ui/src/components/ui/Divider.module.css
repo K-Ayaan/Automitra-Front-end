@@ -1,0 +1,10 @@
+.divider {
+  height: 1px;
+  border: 0;
+  background: var(--border-hairline);
+}
+
+/** Rhythm used between the labelled sub-sections of a settings card. */
+.section {
+  margin: 26px 0 20px;
+}

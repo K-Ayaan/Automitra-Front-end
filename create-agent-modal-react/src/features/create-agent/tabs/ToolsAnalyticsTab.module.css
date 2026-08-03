@@ -1,0 +1,71 @@
+.ruleAbove {
+  padding: 12px 0 11px;
+  margin-top: 6px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.ruleBoth {
+  padding: 12px 0;
+  margin-top: 6px;
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  background: var(--surface-active);
+  border-radius: var(--radius-control);
+}
+
+.emptyLabel {
+  flex: 1;
+  min-width: 0;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.webhookRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.webhookInput {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Completion callout at the end of the flow. */
+.done {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-top: 12px;
+  background: var(--surface-active);
+  border-radius: var(--radius-control);
+}
+
+.doneIcon {
+  display: flex;
+  flex: none;
+  margin-top: 1px;
+  color: var(--text-primary);
+}
+
+.doneTitle {
+  font-size: 13.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.doneBody {
+  margin-top: 4px;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+  line-height: 1.5;
+  text-wrap: pretty;
+}

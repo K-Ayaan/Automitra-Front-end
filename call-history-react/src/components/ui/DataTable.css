@@ -1,0 +1,88 @@
+.am-table {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.am-table__scroll {
+  min-height: 0;
+  overflow: auto;
+}
+
+.am-table__head,
+.am-table__row {
+  display: grid;
+  gap: 16px;
+  align-items: center;
+  /* Fixed tracks + gutters must not compress; the wrapper scrolls instead. */
+  min-width: max-content;
+}
+
+.am-table__head {
+  padding: 13px 24px;
+  border-bottom: 1px solid var(--border-hairline);
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--am-text-tertiary);
+  /* Header stays put while the body scrolls. */
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--surface-card);
+}
+
+.am-table__row {
+  padding: 15px 24px;
+  border-bottom: 1px solid var(--am-border-soft);
+  font-size: 13.5px;
+  color: var(--text-primary);
+}
+
+.am-table__row--interactive {
+  cursor: pointer;
+}
+
+.am-table__row--interactive:hover {
+  background: var(--am-surface-row-hover);
+}
+
+.am-table__row--selected {
+  background: var(--am-surface-row-hover);
+}
+
+.am-table__row--selected:hover {
+  background: var(--am-surface-hover);
+}
+
+.am-table__cell {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.am-table__cell--right {
+  text-align: right;
+}
+
+.am-table__empty-value {
+  color: var(--am-text-tertiary);
+}
+
+.am-table__empty {
+  padding: 40px 24px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+}
+
+.am-table__footer {
+  flex: none;
+}

@@ -1,0 +1,160 @@
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.language {
+  flex: none;
+  width: 220px;
+}
+
+.search {
+  flex: 1;
+  min-width: 0;
+}
+
+.list {
+  margin-top: 20px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.voice {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 13px 12px;
+  border: 0;
+  border-bottom: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background: transparent;
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--duration-fast);
+}
+
+.voice:last-child {
+  border-bottom: 0;
+}
+
+.voice:hover:not(.selected) {
+  background: #fbfbfa;
+}
+
+.selected {
+  background: var(--surface-active);
+}
+
+/* Play / pause control ---------------------------------------------------- */
+.play {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--gray-400);
+  border-radius: 50%;
+  background: var(--surface-card);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.playing {
+  border-color: transparent;
+  background: var(--fill-cta);
+  color: var(--fill-cta-text);
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.nameRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.name {
+  font-size: var(--text-body);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.meta {
+  margin-top: 2px;
+  font-size: var(--text-caption);
+  color: var(--text-secondary);
+}
+
+/* Four-bar equalizer shown while a sample plays. */
+.wave {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+}
+
+.wave span {
+  width: 2px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--gray-400);
+  animation: wv 0.8s ease-in-out infinite;
+}
+
+.wave span:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.wave span:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.wave span:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+@keyframes wv {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.waveIcon {
+  display: flex;
+  flex: none;
+  color: var(--gray-400);
+}
+
+/* Selection radio --------------------------------------------------------- */
+.radio {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gray-400);
+}
+
+.radioOn {
+  border-color: transparent;
+  background: var(--fill-cta);
+}
+
+.radioDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--surface-card);
+}

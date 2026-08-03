@@ -1,0 +1,28 @@
+.viewSwitcher {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.toolbarSearch {
+  flex: 1;
+  max-width: 320px;
+}
+
+.toolbarFilters {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}

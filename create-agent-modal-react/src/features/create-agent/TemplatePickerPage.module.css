@@ -1,0 +1,202 @@
+/* Rail --------------------------------------------------------------------- */
+.rail {
+  width: 220px;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 14px;
+  background: var(--surface-card);
+  border-right: 1px solid var(--border-hairline);
+  overflow-y: auto;
+}
+
+/* Outlined near-black CTA — "Blank template". */
+.blank {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 38px;
+  border: 1.5px solid var(--text-primary);
+  border-radius: var(--radius-control);
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background var(--duration-fast);
+}
+
+.blank:hover {
+  background: var(--surface-active);
+}
+
+.divider {
+  height: 1px;
+  background: var(--border-hairline);
+  margin: 14px 0 12px;
+}
+
+.railHeading {
+  padding: 0 10px 8px;
+  font-size: 10.5px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.industry {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 11px 12px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--duration-fast);
+}
+
+.industry:hover:not(.industryActive) {
+  background: var(--surface-active);
+}
+
+.industryActive {
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  background: var(--surface-active);
+}
+
+.industryIcon {
+  display: flex;
+  flex: none;
+}
+
+/* Content ------------------------------------------------------------------ */
+.content {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 24px 44px 0 32px;
+  overflow-y: auto;
+}
+
+.content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.content::-webkit-scrollbar-thumb {
+  background: #c7c7c3;
+  border-radius: 8px;
+}
+
+.content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sectionLabel {
+  margin: 26px 0 12px;
+  font-size: 10.5px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding-bottom: 24px;
+}
+
+@media (max-width: 1080px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Template card ------------------------------------------------------------ */
+.card {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--duration-fast), border-color var(--duration-fast);
+}
+
+.card:hover {
+  background: #fbfbfa;
+  border-color: var(--gray-400);
+}
+
+.cardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--surface-active);
+  color: var(--text-primary);
+}
+
+.cardTitle {
+  margin-top: 14px;
+  font-size: 14.5px;
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+  text-wrap: pretty;
+}
+
+.cardDescription {
+  margin-top: 4px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.cardActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.cardAction {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background var(--duration-fast), border-color var(--duration-fast);
+}
+
+.cardAction:hover {
+  background: var(--surface-active);
+  border-color: var(--gray-400);
+}
+
+.empty {
+  padding: 28px 0;
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+}

@@ -1,0 +1,124 @@
+.am-sidebar {
+  width: var(--sidebar-width);
+  flex: none;
+  background: var(--surface-sidebar);
+  border-right: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-5) 14px var(--space-4);
+}
+
+.am-sidebar__brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 var(--space-2) var(--space-5);
+}
+
+.am-sidebar__brand-name {
+  font: var(--weight-heavy) 15px var(--font-sans);
+  letter-spacing: -0.01em;
+}
+
+.am-sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.am-sidebar__section {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.am-sidebar__section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--space-2) 10px 6px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Groups after the first sit further down the rail. */
+.am-sidebar__section + .am-sidebar__section .am-sidebar__section-header {
+  padding-top: var(--space-4);
+}
+
+.am-sidebar__section-title {
+  font: var(--weight-bold) var(--text-eyebrow) var(--font-sans);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.am-sidebar__chevron {
+  flex: none;
+  color: var(--text-secondary);
+  transition: transform var(--motion-fast) var(--ease-standard);
+}
+
+.am-sidebar__chevron.is-collapsed {
+  transform: rotate(-90deg);
+}
+
+.am-sidebar__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: var(--space-2) 10px;
+  border: none;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text-secondary);
+  font: var(--weight-medium) var(--text-nav) var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--motion-fast) var(--ease-standard),
+    color var(--motion-fast) var(--ease-standard);
+}
+
+.am-sidebar__item:hover {
+  background: var(--surface-active);
+  color: var(--text-primary);
+}
+
+/* Active state carries no colour accent — light-gray pill, bold near-black text. */
+.am-sidebar__item.is-active {
+  background: var(--surface-active);
+  color: var(--text-primary);
+  font-weight: var(--weight-bold);
+}
+
+.am-sidebar__item > svg {
+  flex: none;
+}
+
+.am-sidebar__user {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px var(--space-2);
+  border-top: 1px solid var(--border-hairline);
+}
+
+.am-sidebar__user-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.am-sidebar__user-name {
+  font: var(--weight-bold) var(--text-meta) var(--font-sans);
+}
+
+.am-sidebar__user-role {
+  font: var(--weight-regular) 11px var(--font-sans);
+  color: var(--text-secondary);
+}

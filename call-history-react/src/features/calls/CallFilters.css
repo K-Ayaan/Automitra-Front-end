@@ -1,0 +1,23 @@
+.am-call-filters {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 20px 18px;
+}
+
+.am-call-filters__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (max-width: 640px) {
+  .am-call-filters__row {
+    flex-wrap: wrap;
+  }
+
+  .am-call-filters__row .am-field--select {
+    width: 100% !important;
+  }
+}

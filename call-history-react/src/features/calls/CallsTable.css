@@ -1,0 +1,34 @@
+.am-calls__phone {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.am-calls__direction {
+  display: inline-flex;
+  flex: none;
+  color: var(--text-secondary);
+}
+
+.am-calls__duration {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+}
+
+.am-calls__whatsapp {
+  display: inline-flex;
+  color: var(--am-icon-muted);
+}
+
+.am-calls__whatsapp--sent {
+  color: var(--text-primary);
+}
+
+.am-calls__view {
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

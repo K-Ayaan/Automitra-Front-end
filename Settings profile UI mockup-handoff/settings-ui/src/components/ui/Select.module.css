@@ -1,0 +1,43 @@
+.wrapper {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.select {
+  appearance: none;
+  height: var(--control-height);
+  width: 100%;
+  padding: 0 36px 0 12px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background: var(--surface-card);
+  color: var(--text-primary);
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: border-color 120ms ease;
+}
+
+.select:hover:not(:disabled) {
+  border-color: var(--gray-400);
+}
+
+.select:disabled {
+  background: var(--surface-subtle);
+  cursor: default;
+}
+
+/** No value chosen yet — matches the placeholder grey of the text inputs. */
+.placeholder {
+  color: var(--text-placeholder);
+}
+
+.chevron {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+  pointer-events: none;
+}

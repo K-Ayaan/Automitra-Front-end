@@ -1,0 +1,25 @@
+/* Mucho Sans — brand font supplied in the handoff bundle (_ds/.../fonts).
+ *
+ * The OTFs are missing punctuation, symbol, and the digit 4 glyphs, so those
+ * characters render as tofu (e.g. "you'd" → "you±d"). The prototypes patch this
+ * with a system-font face limited to the missing ranges, listed FIRST in the
+ * stack so it wins for those codepoints only. Ported verbatim. */
+@font-face {
+  font-family: 'MuchoPatch';
+  src: local('Helvetica Neue'), local('Arial'), local('Liberation Sans');
+  unicode-range: U+0021-002F, U+0034, U+003A-0040, U+005B-0060, U+007B-007E, U+2018-201D,
+    U+2022, U+2026, U+00B7;
+}
+
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_thin.otf') format('opentype');font-weight:100;font-style:normal;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_thinitalic.otf') format('opentype');font-weight:100;font-style:italic;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_light.otf') format('opentype');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_lightitalic.otf') format('opentype');font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_regular.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_italic.otf') format('opentype');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_bold.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_bolditalic.otf') format('opentype');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_heavy.otf') format('opentype');font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_heavyitalic.otf') format('opentype');font-weight:800;font-style:italic;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_black.otf') format('opentype');font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:'Mucho Sans';src:url('/fonts/fonnts.com-mucho_sans_blackitalic.otf') format('opentype');font-weight:900;font-style:italic;font-display:swap}
